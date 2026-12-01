@@ -1,6 +1,6 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!1 &5165476815932219316
+--- !u!1 &7492480787201301200
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -8,24 +8,24 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 5871187290244329819}
+  - component: {fileID: 4110290134893815320}
   m_Layer: 0
-  m_Name: LookPoint
+  m_Name: CameraTarget
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &5871187290244329819
+--- !u!4 &4110290134893815320
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5165476815932219316}
+  m_GameObject: {fileID: 7492480787201301200}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.00000005960463, y: -0.0000001053671, z: 0.00000002107342, w: 1}
-  m_LocalPosition: {x: -0, y: 0.8, z: 2}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0.8, z: 1}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -103,8 +103,8 @@ PrefabInstance:
     m_RemovedGameObjects: []
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: f0e68cc8cbb9e304e9c2a6a88ca3bc02, type: 3}
-      insertIndex: 0
-      addedObject: {fileID: 5871187290244329819}
+      insertIndex: -1
+      addedObject: {fileID: 4110290134893815320}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: f0e68cc8cbb9e304e9c2a6a88ca3bc02, type: 3}
       insertIndex: -1
@@ -117,10 +117,10 @@ PrefabInstance:
       addedObject: {fileID: 5423791822206304391}
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: f0e68cc8cbb9e304e9c2a6a88ca3bc02, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 8596231117485167759}
+      addedObject: {fileID: 8268208792653543640}
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: f0e68cc8cbb9e304e9c2a6a88ca3bc02, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 977607754997394555}
+      addedObject: {fileID: 8596231117485167759}
   m_SourcePrefab: {fileID: 100100000, guid: f0e68cc8cbb9e304e9c2a6a88ca3bc02, type: 3}
 --- !u!1 &270294101637061315 stripped
 GameObject:
@@ -197,6 +197,20 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &8268208792653543640
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 270294101637061315}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0bbdedc96e2e9cd4281357e087b55be3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FirstPersonCamera
+  playerBody: {fileID: 615752492655149177}
+  sensitivity: 100
 --- !u!114 &8596231117485167759
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -213,34 +227,8 @@ MonoBehaviour:
   rb: {fileID: 8469817682529473374}
   walkSpeed: 2
   runSpeed: 5
---- !u!114 &977607754997394555
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 270294101637061315}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 664562ab3f850c74587339d818f5900d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerLook
-  lookpoint: {fileID: 5871187290244329819}
-  head: {fileID: 7712921242032398937}
-  sensitivity: 1
-  horizontalRange: 3
-  verticalRange: 2
-  forwardDistance: 2
-  lookPointSmoothTime: 0.12
-  maxHeadAngle: 40
-  headSpeed: 3
 --- !u!4 &615752492655149177 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: f0e68cc8cbb9e304e9c2a6a88ca3bc02, type: 3}
-  m_PrefabInstance: {fileID: 1081196909264693138}
-  m_PrefabAsset: {fileID: 0}
---- !u!4 &7712921242032398937 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 7208261743932278219, guid: f0e68cc8cbb9e304e9c2a6a88ca3bc02, type: 3}
   m_PrefabInstance: {fileID: 1081196909264693138}
   m_PrefabAsset: {fileID: 0}
