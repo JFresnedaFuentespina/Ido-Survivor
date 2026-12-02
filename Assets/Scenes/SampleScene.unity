@@ -197,8 +197,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Unity.Animation.Rigging::UnityEngine.Animations.Rigging.TwoBoneIKConstraint
   m_Weight: 1
   m_Data:
-    m_Root: {fileID: 466742035}
-    m_Mid: {fileID: 466742034}
+    m_Root: {fileID: 1197217522}
+    m_Mid: {fileID: 466742035}
     m_Tip: {fileID: 466742033}
     m_Target: {fileID: 1109588367}
     m_Hint: {fileID: 1912984777}
@@ -513,6 +513,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 38.676
       objectReference: {fileID: 0}
+    - target: {fileID: 7564644939404186905, guid: c3e313266d2184a4aa983625437e079a, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
@@ -567,11 +571,6 @@ MonoBehaviour:
 --- !u!4 &466742033 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3348594719541373882, guid: c3e313266d2184a4aa983625437e079a, type: 3}
-  m_PrefabInstance: {fileID: 466742029}
-  m_PrefabAsset: {fileID: 0}
---- !u!4 &466742034 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 2910120436732433159, guid: c3e313266d2184a4aa983625437e079a, type: 3}
   m_PrefabInstance: {fileID: 466742029}
   m_PrefabAsset: {fileID: 0}
 --- !u!4 &466742035 stripped
@@ -840,13 +839,18 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1109588366}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.18617715, y: -0.45092568, z: -0.48751703, w: 0.7241072}
-  m_LocalPosition: {x: -0.000000004967054, y: 0.5010001, z: 0.574}
+  m_LocalRotation: {x: 0.34966385, y: -0.49692288, z: -0.53598714, w: 0.58610636}
+  m_LocalPosition: {x: 0.11499958, y: 0.5619992, z: 0.44700068}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 466742031}
-  m_LocalEulerAnglesHint: {x: -9.79, y: -57.876, z: -62.48}
+  m_LocalEulerAnglesHint: {x: -7.054, y: -74.716, z: -79.497}
+--- !u!4 &1197217522 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6712706085399790853, guid: c3e313266d2184a4aa983625437e079a, type: 3}
+  m_PrefabInstance: {fileID: 466742029}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &1571363769 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4110290134893815320, guid: c3e313266d2184a4aa983625437e079a, type: 3}
@@ -1453,7 +1457,7 @@ Camera:
   m_Depth: 0
   m_CullingMask:
     serializedVersion: 2
-    m_Bits: 55
+    m_Bits: 4294967295
   m_RenderingPath: -1
   m_TargetTexture: {fileID: 0}
   m_TargetDisplay: 0
