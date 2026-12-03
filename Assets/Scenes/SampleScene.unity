@@ -513,6 +513,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 38.676
       objectReference: {fileID: 0}
+    - target: {fileID: 4110290134893815320, guid: c3e313266d2184a4aa983625437e079a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.75
+      objectReference: {fileID: 0}
+    - target: {fileID: 4110290134893815320, guid: c3e313266d2184a4aa983625437e079a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.133
+      objectReference: {fileID: 0}
     - target: {fileID: 7564644939404186905, guid: c3e313266d2184a4aa983625437e079a, type: 3}
       propertyPath: m_IsActive
       value: 1
@@ -749,7 +757,7 @@ MonoBehaviour:
     LookAtTarget: {fileID: 0}
     CustomLookAtTarget: 0
   Lens:
-    FieldOfView: 60.000004
+    FieldOfView: 90
     OrthographicSize: 30
     NearClipPlane: 0.3
     FarClipPlane: 1000
@@ -777,7 +785,7 @@ Transform:
   m_GameObject: {fileID: 1018827440}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -1.58909, y: 13.34, z: 2.4}
+  m_LocalPosition: {x: -1.58909, y: 13.04, z: 1.602}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -840,7 +848,7 @@ Transform:
   m_GameObject: {fileID: 1109588366}
   serializedVersion: 2
   m_LocalRotation: {x: 0.34966385, y: -0.49692288, z: -0.53598714, w: 0.58610636}
-  m_LocalPosition: {x: 0.11499958, y: 0.5619992, z: 0.44700068}
+  m_LocalPosition: {x: 0.236, y: 0.57, z: 0.527}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1451,7 +1459,7 @@ Camera:
     height: 1
   near clip plane: 0.3
   far clip plane: 1000
-  field of view: 60.000004
+  field of view: 90
   orthographic: 0
   orthographic size: 30
   m_Depth: 0
@@ -1478,7 +1486,7 @@ Transform:
   m_GameObject: {fileID: 2061483769}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -1.58909, y: 13.34, z: 2.4}
+  m_LocalPosition: {x: -1.58909, y: 13.04, z: 1.602}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
