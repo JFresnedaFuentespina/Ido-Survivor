@@ -10,6 +10,7 @@ public class Shoot : MonoBehaviour
     [Header("Settings")]
     [SerializeField] private float bulletSpeed = 30f;
     [SerializeField] private float maxDistance = 1000f;
+    [SerializeField] private GameObject playerBody;
 
     private Camera playerCamera;
 
@@ -50,6 +51,15 @@ public class Shoot : MonoBehaviour
             shootPoint.position,
             Quaternion.LookRotation(direction)
         );
+
+        // Ignorar colisiones con el jugador
+        Collider bulletCollider = newBullet.GetComponent<Collider>();
+        Collider[] playerColliders = playerBody.GetComponentsInChildren<Collider>();
+
+        foreach (Collider playerCollider in playerColliders)
+        {
+            Physics.IgnoreCollision(bulletCollider, playerCollider);
+        }
 
         Rigidbody rb = newBullet.GetComponent<Rigidbody>();
         rb.linearVelocity = direction * bulletSpeed;

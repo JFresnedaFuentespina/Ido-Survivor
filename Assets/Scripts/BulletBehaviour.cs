@@ -15,14 +15,18 @@ public class BulletBehaviour : MonoBehaviour
 
     }
 
-    void OnCollisionEnter(Collision collision)
+    void OnTriggerEnter(Collider other)
     {
-        if (collision.gameObject.tag == "Enemy")
+        if (other.gameObject.tag == "Enemy")
         {
-            EnemyHealth enemyHealth = collision.gameObject.GetComponent<EnemyHealth>();
+            EnemyHealth enemyHealth = other.gameObject.GetComponent<EnemyHealth>();
             enemyHealth.Damage(damage);
-        }
 
-        Destroy(gameObject);
+            Destroy(gameObject);
+        }
+        else
+        {
+            Destroy(gameObject, 3f);
+        }
     }
 }
