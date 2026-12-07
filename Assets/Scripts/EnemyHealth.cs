@@ -5,12 +5,15 @@ public class EnemyHealth : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     [SerializeField] private float maxHealth;
 
+    private EnemyFSM enemyFSM;
+
     private Collider collider;
     private float currentHealth;
     void Start()
     {
         collider = GetComponent<Collider>();
         currentHealth = maxHealth;
+        enemyFSM = GetComponent<EnemyFSM>();
     }
 
     // Update is called once per frame
@@ -28,6 +31,7 @@ public class EnemyHealth : MonoBehaviour
         else
         {
             currentHealth -= amount;
+            enemyFSM.isHit = true;
         }
 
         CheckDeath();
@@ -48,6 +52,7 @@ public class EnemyHealth : MonoBehaviour
 
     public void Die()
     {
+        enemyFSM.isAlive = false;
         collider.enabled = false;
         Destroy(gameObject, 3f);
     }
