@@ -14890,6 +14890,34 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 2602402774935899176, guid: 5abd6f97766ead84397268c287892e4f, type: 3}
   m_PrefabInstance: {fileID: 124530221}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &127557467 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1720094649547807153, guid: 6ba7394039fc75147a2eba019d5760c0, type: 3}
+  m_PrefabInstance: {fileID: 2130627119}
+  m_PrefabAsset: {fileID: 0}
+--- !u!136 &127557475
+CapsuleCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 127557467}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Radius: 0.3
+  m_Height: 1.2
+  m_Direction: 1
+  m_Center: {x: 0, y: 0.5, z: 0}
 --- !u!1001 &127574948
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -223666,10 +223694,22 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    - target: {fileID: 3893188036255868259, guid: 6ba7394039fc75147a2eba019d5760c0, type: 3}
+      propertyPath: m_Constraints
+      value: 80
+      objectReference: {fileID: 0}
+    - target: {fileID: 3893188036255868259, guid: 6ba7394039fc75147a2eba019d5760c0, type: 3}
+      propertyPath: m_IsKinematic
+      value: 1
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 6846667113562281765, guid: 6ba7394039fc75147a2eba019d5760c0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1720094649547807153, guid: 6ba7394039fc75147a2eba019d5760c0, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 127557475}
   m_SourcePrefab: {fileID: 100100000, guid: 6ba7394039fc75147a2eba019d5760c0, type: 3}
 --- !u!1001 &2132112295
 PrefabInstance:
