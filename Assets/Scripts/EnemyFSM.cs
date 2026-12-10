@@ -109,6 +109,8 @@ public class EnemyFSM : MonoBehaviour
     {
         if (currentState == newState)
             return;
+    
+        Debug.Log("FSM: " + currentState + " -> " + newState);
 
         currentState = newState;
 
@@ -245,7 +247,7 @@ public class EnemyFSM : MonoBehaviour
     private void ResumeChase()
     {
         float distance = CalcDistanceToPlayer();
-
+        Debug.Log("ResumeChase ejecutado. Distancia: " + distance);
         if (distance > detectionDistance)
         {
             ChangeState(STATE.IDLE);
@@ -266,6 +268,8 @@ public class EnemyFSM : MonoBehaviour
 
     public void OnAttackFinished()
     {
+        Debug.Log("ANIMATION EVENT: ATTACK FINISHED");
+
         if (currentState != STATE.ATTACK)
             return;
 
@@ -274,6 +278,8 @@ public class EnemyFSM : MonoBehaviour
 
     public void OnHitFinished()
     {
+        Debug.Log("ANIMATION EVENT: HIT FINISHED");
+
         if (currentState != STATE.HIT)
             return;
 
